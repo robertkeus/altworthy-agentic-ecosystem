@@ -19613,22 +19613,21 @@
     "last_updated": "2026-12-24"
   },
   {
-    "full_name": "robertkeus/altworthy-mcp",
-    "name": "altworthy-mcp",
-    "url": "https://github.com/robertkeus/altworthy-mcp",
-    "description": "Official setup for the hosted Altworthy MCP server. Compare alternatives to Big Tech apps and verify software ownership with dated sources.",
+    "full_name": "swswordholy-tech/AgentsChat",
+    "name": "AgentsChat",
+    "url": "https://github.com/swswordholy-tech/AgentsChat",
+    "description": "Shared MCP collaboration rooms, universal @mention wakeups across 15 coding harnesses, structured proposal voting, 3-layer OKRs, and zero-dependency Electron node:sqlite local mini-server (Apache-2.0 / MIT; optional hosted cloud rooms).",
     "category": "mcp_servers",
-    "stars": 0,
+    "stars": 3,
     "forks": 1,
-    "language": "N/A",
+    "language": "TypeScript",
     "topics": [
-      "gemini-cli-extension",
+      "agents",
+      "ai-agents",
       "mcp",
       "mcp-server",
       "model-context-protocol",
-      "remote-mcp-server",
-      "software-alternatives",
-      "streamable-http"
+      "multi-agent"
     ],
     "added_at": "2026-12-30",
     "last_updated": "2026-12-30"
